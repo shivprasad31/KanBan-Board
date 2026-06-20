@@ -7,7 +7,7 @@ A simple, dark-themed Kanban board built with **HTML, CSS, and vanilla JavaScrip
   Example:
   ![Kanban Board Preview](./screenshots/banner.png)
 -->
-![Kanban Board Preview](image.png)
+![Kanban Image](/Images/image-3.png)
 
 ## ✨ Features
 
@@ -18,8 +18,8 @@ A simple, dark-themed Kanban board built with **HTML, CSS, and vanilla JavaScrip
 - 🎨 Clean dark UI with a translucent, blurred modal background
 
 ## 🖼️ Screenshots
-![Modal](image-1.png)
-![Drag and drop](image-2.png)
+![Modal](/Images/image-4.png)
+![Drag and Drop](/Images/image.png)
 <!--
   Add 2-4 screenshots/GIFs below showing different states of the app.
   Suggested shots: full board view, the "Add Task" modal open, and a task mid-drag.
