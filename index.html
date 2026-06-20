@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <!-- Navigation section mainly consist of the Name and the button that will help to create new tasks -->
+        <nav>
+            <div class="left">
+                <h1>KanBan Board</h1>
+            </div>
+            <div class="right">
+                <button id="addTask"class="nav-button">Add New Task</button>
+            </div>
+        </nav>
+        <!-- This section Mainly focuses on three board that KanBan use  -->
+        <section>
+            <div class="task-column" id="todo">
+                <header>
+                    <h1 class="left">TO DO</h1>
+                    <h2 class="right">1</h2>
+                </header>
+                <div draggable="true" class="task">
+                    <h2>Task 1</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel facere eligendi dignissimos nihil? Exercitationem repudiandae hic.</p>
+                    <button>Delete</button>
+                </div>
+            </div>
+            <div class="task-column" id="progress">
+                <header>
+                    <h1 class="left">In Progress</h1>
+                    <h2 class="right">0</h2>
+                </header>
+            </div>
+            <div class="task-column" id="completed">
+                <header>
+                    <h1 class="left">Completed</h1>
+                    <h2 class="right">0</h2>
+                </header>
+            </div>
+        </section>
+    </main>
+
+    <!-- This section is about the modal and adding the new task  -->
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+                <button class="modal-close" id="modal-close">&times;</button>
+                <h2 class="modal-title">Add New Task</h2>
+                <div class="modal-field">
+                <label for="task-title">Title</label>
+                <input type="text" id="task-title" placeholder="Enter task title">
+            </div>
+        <div class="modal-field">
+                <label for="task-desc">Description</label>
+                <textarea id="task-desc" rows="4" placeholder="Enter task description"></textarea>
+        </div>
+            <button class="modal-add-btn" id="modal-add-btn">Add Task</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
