@@ -7,7 +7,7 @@ A simple, dark-themed Kanban board built with **HTML, CSS, and vanilla JavaScrip
   Example:
   ![Kanban Board Preview](./screenshots/banner.png)
 -->
-![Kanban Image](/Images/image-3.png)
+![Banner](image.png)
 
 ## ✨ Features
 
